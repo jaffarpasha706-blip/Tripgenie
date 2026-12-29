@@ -1,0 +1,2 @@
+# Tripgenie
+AI Travel Planner
